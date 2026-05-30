@@ -157,6 +157,44 @@ const Hero1 = () => {
                 Partner with us
               </p>
             </Link>
+            <a href="https://lastmile.afridelivery.com" target="_blank" rel="noopener noreferrer">
+              <p
+                className="btn-twentyOne fw-200 tran3s mt-20 cursor-pointer user-select-none"
+                style={{
+                  padding: "15px 25px",
+                  width: "200px",
+                  textAlign: "center",
+                  fontSize: "18px",
+                  fontWeight: "400",
+                  color: "rgba(255, 255, 255, 0.9)",
+                  background: "rgba(255, 255, 255, 0.1)",
+                  backdropFilter: "blur(10px)",
+                  WebkitBackdropFilter: "blur(10px)",
+                  border: "1px solid rgba(255, 255, 255, 0.2)",
+                  borderRadius: "16px",
+                  transition: "all 0.3s ease",
+                  boxShadow: "0 8px 32px rgba(0, 0, 0, 0.1)",
+                  position: "relative",
+                  overflow: "hidden",
+                }}
+                onMouseEnter={(e) => {
+                  e.target.style.background = "rgba(255, 255, 255, 0.2)";
+                  e.target.style.backdropFilter = "blur(15px)";
+                  e.target.style.WebkitBackdropFilter = "blur(15px)";
+                  e.target.style.boxShadow = "0 0 20px rgba(255, 255, 255, 0.6), 0 0 40px rgba(255, 255, 255, 0.4)";
+                  e.target.style.border = "1px solid rgba(255, 255, 255, 0.8)";
+                }}
+                onMouseLeave={(e) => {
+                  e.target.style.background = "rgba(255, 255, 255, 0.1)";
+                  e.target.style.backdropFilter = "blur(10px)";
+                  e.target.style.WebkitBackdropFilter = "blur(10px)";
+                  e.target.style.boxShadow = "0 8px 32px rgba(0, 0, 0, 0.1)";
+                  e.target.style.border = "1px solid rgba(255, 255, 255, 0.2)";
+                }}
+              >
+                Last Mile
+              </p>
+            </a>
             <a href="https://afridelivery.app/">
               <p
                 className="btn-twentyOne fw-200 tran3s mt-20 cursor-pointer user-select-none"

@@ -7,6 +7,7 @@ const navItems = [
   // { title: "Portfolio", href: "#s3" },
   { title: "API", href: "/api" },
   { title: "Partner with us", href: "/partner" },
+  { title: "Last Mile", href: "https://lastmile.afridelivery.com" },
   { title: "FAQ", href: "/faq" },
   { title: "Contact", href: "/contact" },
 ];
