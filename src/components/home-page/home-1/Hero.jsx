@@ -45,38 +45,64 @@ const Hero1 = () => {
              <div 
                className="glassy-text"
                style={{
-                 fontSize: "3.5rem",
-                 fontWeight: "100",
-                 letterSpacing: "2px",
-                 fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
-                 lineHeight: "1.2",
+                 lineHeight: "1.3",
                  color: "white",
-                 WebkitTextStroke: "2px rgba(255, 255, 255, 0.8)",
-                 textStroke: "2px rgba(255, 255, 255, 0.8)",
-                 display: "inline-block"
+                 display: "inline-block",
+                 textShadow: "0 4px 15px rgba(0, 0, 0, 0.25)"
                }}
              >
-               Premier Ecommerce<br />and Logistics
+               <span style={{
+                 fontFamily: "'Playfair Display', serif",
+                 fontStyle: "italic",
+                 fontWeight: "400",
+                 fontSize: "4.2rem",
+                 letterSpacing: "1px",
+                 display: "block"
+               }}>Premier</span>
+               <span style={{
+                 fontFamily: "'Outfit', sans-serif",
+                 fontWeight: "300",
+                 fontSize: "2.2rem",
+                 letterSpacing: "6px",
+                 textTransform: "uppercase",
+                 display: "block",
+                 marginTop: "5px",
+                 color: "rgba(255, 255, 255, 0.95)"
+               }}>Ecommerce & Logistics</span>
              </div>
             
             {/* Fallback for browsers without backdrop-filter support */}
             <div 
               className="fallback-text text-white text-center"
               style={{
-                fontSize: "3.5rem",
-                fontWeight: "100",
-                letterSpacing: "2px",
-                fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
-                lineHeight: "1.2",
+                lineHeight: "1.3",
                 position: "absolute",
                 top: "0",
                 left: "50%",
                 transform: "translateX(-50%)",
                 opacity: "0",
-                pointerEvents: "none"
+                pointerEvents: "none",
+                textShadow: "0 4px 15px rgba(0, 0, 0, 0.25)"
               }}
             >
-              Premier Ecommerce<br />and Logistics
+               <span style={{
+                 fontFamily: "'Playfair Display', serif",
+                 fontStyle: "italic",
+                 fontWeight: "400",
+                 fontSize: "4.2rem",
+                 letterSpacing: "1px",
+                 display: "block"
+               }}>Premier</span>
+               <span style={{
+                 fontFamily: "'Outfit', sans-serif",
+                 fontWeight: "300",
+                 fontSize: "2.2rem",
+                 letterSpacing: "6px",
+                 textTransform: "uppercase",
+                 display: "block",
+                 marginTop: "5px",
+                 color: "rgba(255, 255, 255, 0.95)"
+               }}>Ecommerce & Logistics</span>
             </div>
           </div>
           
